@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 3925.45,
+    "balance": 3975.99,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 150,
-    "wins": 57,
-    "losses": 93,
-    "win_rate_pct": 38.0,
-    "expectancy_R": -0.16,
-    "total_R": -24.025,
+    "trades_closed": 152,
+    "wins": 58,
+    "losses": 94,
+    "win_rate_pct": 38.2,
+    "expectancy_R": -0.15,
+    "total_R": -22.761,
     "max_drawdown_pct": 25.36
   },
   "open_trades": [],
@@ -2895,6 +2895,44 @@
       "r_multiple": 0.405,
       "pnl_usd": 15.86,
       "balance_after": 3925.45
+    },
+    {
+      "id": "2026-11-30-AMD-6",
+      "ticker": "AMD",
+      "setup": "vwap_pullback",
+      "entry": 432.65,
+      "stop": 429.79,
+      "target": 438.37,
+      "shares": 13,
+      "risk_usd": 37.17999999999944,
+      "opened": "2026-11-30",
+      "entry_bar": 20,
+      "note": "Held above VWAP then first pullback into it (bar 19); long on reclaim of 432.64, stop under the dip 430.22.",
+      "exit": 429.79,
+      "closed": "2026-11-30",
+      "reason": "stop",
+      "r_multiple": -1.05,
+      "pnl_usd": -39.04,
+      "balance_after": 3886.41
+    },
+    {
+      "id": "2026-11-30-NVDA-5",
+      "ticker": "NVDA",
+      "setup": "vwap_pullback",
+      "entry": 149.86,
+      "stop": 148.65,
+      "target": 152.28,
+      "shares": 32,
+      "risk_usd": 38.720000000000255,
+      "opened": "2026-11-30",
+      "entry_bar": 20,
+      "note": "Held above VWAP then first pullback into it (bar 18); long on reclaim of 149.85, stop under the dip 148.80.",
+      "exit": 152.72,
+      "closed": "2026-11-30",
+      "reason": "target",
+      "r_multiple": 2.314,
+      "pnl_usd": 89.58,
+      "balance_after": 3975.99
     }
   ],
   "sessions": [
@@ -3829,6 +3867,16 @@
       ],
       "realized_R": 0.255,
       "actions": "AAPL eod_flat -0.15R; QQQ eod_flat +0.41R",
+      "personality": "owl"
+    },
+    {
+      "date": "2026-11-30",
+      "trades": [
+        "2026-11-30-AMD-6",
+        "2026-11-30-NVDA-5"
+      ],
+      "realized_R": 1.264,
+      "actions": "AMD stop -1.05R; NVDA target +2.31R",
       "personality": "owl"
     }
   ],

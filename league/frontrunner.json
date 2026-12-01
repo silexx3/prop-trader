@@ -1369,6 +1369,19 @@
         "No setup = no trade. Most sessions in a two-setup system are correctly boring."
       ],
       "variant": "pullback-deep-swing"
+    },
+    {
+      "date": "2026-11-30",
+      "regime": "SPY 732.92, downtrend (below 20/50); QQQ 658.15, downtrend (below 20/50)",
+      "actions": "No trades. No setup = no trade; sitting out is a position..",
+      "trades": [],
+      "realized_R": 0,
+      "brutality": 2,
+      "brutality_note": "Tape moved 1.7% on average; we were flat. Sitting out is a position.",
+      "lessons": [
+        "No setup = no trade. Most sessions in a two-setup system are correctly boring."
+      ],
+      "variant": "pullback-deep-swing"
     }
   ],
   "skipped_candidates": [

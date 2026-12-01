@@ -1331,6 +1331,19 @@
         "No setup = no trade. Most sessions in a two-setup system are correctly boring."
       ],
       "variant": "charter-baseline"
+    },
+    {
+      "date": "2026-11-30",
+      "regime": "SPY 732.92, downtrend (below 20/50); QQQ 658.15, downtrend (below 20/50)",
+      "actions": "AAPL ma_pullback candidate skipped.",
+      "trades": [],
+      "realized_R": 0,
+      "brutality": 2,
+      "brutality_note": "Tape moved 1.7% on average; we were flat. Sitting out is a position.",
+      "lessons": [
+        "Skipped 1 candidate(s) and logged them: skips are data too."
+      ],
+      "variant": "charter-baseline"
     }
   ],
   "skipped_candidates": [
@@ -4461,6 +4474,14 @@
       "entry": 356.75,
       "stop": 339.88,
       "reason": "regime off \u2014 SPY 716.70 below its 50-day SMA 757.85; longs stand down"
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "AAPL",
+      "setup": "ma_pullback",
+      "entry": 359.44,
+      "stop": 339.88,
+      "reason": "regime off \u2014 SPY 732.92 below its 50-day SMA 756.63; longs stand down"
     }
   ]
 }
