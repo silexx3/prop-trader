@@ -7957,6 +7957,86 @@
           "max_drawdown_pct": 4.15
         }
       ]
+    },
+    {
+      "run": 106,
+      "at": "2026-12-02T00:12:00+00:00",
+      "window": [
+        "2011-04-28",
+        "2013-09-10"
+      ],
+      "tickers": [
+        "AAPL",
+        "AMD",
+        "EWA",
+        "EWJ",
+        "EWT",
+        "EWY",
+        "FXI",
+        "INDA",
+        "MSFT",
+        "NVDA",
+        "QQQ",
+        "SPY"
+      ],
+      "results": [
+        {
+          "variant": "charter-baseline",
+          "trades": 23,
+          "expectancy_R": 0.37,
+          "win_rate_pct": 47.8,
+          "total_R": 8.508,
+          "max_drawdown_pct": 4.63
+        },
+        {
+          "variant": "base-6-weeks",
+          "trades": 26,
+          "expectancy_R": 0.324,
+          "win_rate_pct": 46.2,
+          "total_R": 8.436,
+          "max_drawdown_pct": 6.33
+        },
+        {
+          "variant": "base-8-weeks-tight",
+          "trades": 38,
+          "expectancy_R": 0.083,
+          "win_rate_pct": 36.8,
+          "total_R": 3.145,
+          "max_drawdown_pct": 8.29
+        },
+        {
+          "variant": "base-loose-range",
+          "trades": 21,
+          "expectancy_R": 0.539,
+          "win_rate_pct": 52.4,
+          "total_R": 11.319,
+          "max_drawdown_pct": 4.81
+        },
+        {
+          "variant": "pullback-deep-swing",
+          "trades": 19,
+          "expectancy_R": 0.194,
+          "win_rate_pct": 42.1,
+          "total_R": 3.679,
+          "max_drawdown_pct": 5.65
+        },
+        {
+          "variant": "pullback-wide-zone",
+          "trades": 25,
+          "expectancy_R": 0.378,
+          "win_rate_pct": 48.0,
+          "total_R": 9.447,
+          "max_drawdown_pct": 4.82
+        },
+        {
+          "variant": "wider-stop-buffer",
+          "trades": 19,
+          "expectancy_R": -0.123,
+          "win_rate_pct": 31.6,
+          "total_R": -2.328,
+          "max_drawdown_pct": 7.36
+        }
+      ]
     }
   ]
 }
