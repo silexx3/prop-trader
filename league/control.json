@@ -38,7 +38,20 @@
       "note": "Uptrend pullback into 20/50 zone (SMA20 342.91 / SMA50 334.84); entry on reclaim of today's high 354.50, stop below pullback low 325.33."
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "id": "d854e309",
+      "ticker": "INDA",
+      "setup": "ma_pullback",
+      "entry": 52.54,
+      "stop": 51.64,
+      "target": 54.34,
+      "shares": 55,
+      "risk_usd": 49.5,
+      "placed": "2026-12-03",
+      "note": "Uptrend pullback into 20/50 zone (SMA20 52.05 / SMA50 49.12); entry on reclaim of today's high 52.54, stop below pullback low 51.74."
+    }
+  ],
   "closed_trades": [
     {
       "id": "41e95532",
@@ -1438,6 +1451,19 @@
       "brutality_note": "Tape moved 1.7% on average; we were flat. Sitting out is a position.",
       "lessons": [
         "No setup = no trade. Most sessions in a two-setup system are correctly boring."
+      ],
+      "variant": "charter-baseline"
+    },
+    {
+      "date": "2026-12-03",
+      "regime": "SPY 739.27, bounce attempt (above 20, below 50); QQQ 672.16, bounce attempt (above 20, below 50)",
+      "actions": "INDA ma_pullback order placed: entry 52.54, stop 51.64, target 54.34, 55 shares.",
+      "trades": [],
+      "realized_R": 0,
+      "brutality": 2,
+      "brutality_note": "Tape moved 1.9% on average; we were flat. Sitting out is a position.",
+      "lessons": [
+        "Orders placed, none filled yet \u2014 patience between signal and fill is part of the edge."
       ],
       "variant": "charter-baseline"
     }

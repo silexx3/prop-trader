@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 3975.99,
+    "balance": 4067.41,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 152,
-    "wins": 58,
+    "trades_closed": 154,
+    "wins": 60,
     "losses": 94,
-    "win_rate_pct": 38.2,
-    "expectancy_R": -0.15,
-    "total_R": -22.761,
+    "win_rate_pct": 39.0,
+    "expectancy_R": -0.133,
+    "total_R": -20.438,
     "max_drawdown_pct": 25.36
   },
   "open_trades": [],
@@ -2933,6 +2933,44 @@
       "r_multiple": 2.314,
       "pnl_usd": 89.58,
       "balance_after": 3975.99
+    },
+    {
+      "id": "2026-12-03-AMD-6",
+      "ticker": "AMD",
+      "setup": "vwap_pullback",
+      "entry": 478.65,
+      "stop": 473.03,
+      "target": 489.89,
+      "shares": 7,
+      "risk_usd": 39.34000000000003,
+      "opened": "2026-12-03",
+      "entry_bar": 12,
+      "note": "Held above VWAP then first pullback into it (bar 10); long on reclaim of 478.64, stop under the dip 473.50.",
+      "exit": 489.89,
+      "closed": "2026-12-03",
+      "reason": "target",
+      "r_multiple": 1.95,
+      "pnl_usd": 76.71,
+      "balance_after": 4052.7
+    },
+    {
+      "id": "2026-12-03-QQQ-1",
+      "ticker": "QQQ",
+      "setup": "orb_long",
+      "entry": 669.33,
+      "stop": 662.76,
+      "target": 682.47,
+      "shares": 6,
+      "risk_usd": 39.4200000000003,
+      "opened": "2026-12-03",
+      "entry_bar": 9,
+      "note": "30-min opening range 663.42\u2013669.00; long on the break of 669.00 with volume \u2265 1.2\u00d7 the opening average.",
+      "exit": 672.11,
+      "closed": "2026-12-03",
+      "reason": "eod_flat",
+      "r_multiple": 0.373,
+      "pnl_usd": 14.71,
+      "balance_after": 4067.41
     }
   ],
   "sessions": [
@@ -3877,6 +3915,16 @@
       ],
       "realized_R": 1.264,
       "actions": "AMD stop -1.05R; NVDA target +2.31R",
+      "personality": "owl"
+    },
+    {
+      "date": "2026-12-03",
+      "trades": [
+        "2026-12-03-AMD-6",
+        "2026-12-03-QQQ-1"
+      ],
+      "realized_R": 2.323,
+      "actions": "AMD target +1.95R; QQQ eod_flat +0.37R",
       "personality": "owl"
     }
   ],
