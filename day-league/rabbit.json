@@ -5235,6 +5235,13 @@
       "realized_R": 0.56,
       "actions": "QQQ eod_flat +0.37R; NVDA eod_flat +0.19R",
       "personality": "rabbit"
+    },
+    {
+      "date": "2026-12-04",
+      "trades": [],
+      "realized_R": 0,
+      "actions": "No trades \u2014 this personality found nothing worth doing.",
+      "personality": "rabbit"
     }
   ],
   "skipped_candidates": [
