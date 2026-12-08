@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 4243.01,
+    "balance": 4221.46,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 100,
+    "trades_closed": 101,
     "wins": 29,
-    "losses": 71,
-    "win_rate_pct": 29.0,
-    "expectancy_R": -0.338,
-    "total_R": -33.753,
+    "losses": 72,
+    "win_rate_pct": 28.7,
+    "expectancy_R": -0.345,
+    "total_R": -34.803,
     "max_drawdown_pct": 16.57
   },
   "open_trades": [],
@@ -1945,6 +1945,25 @@
       "r_multiple": -1.05,
       "pnl_usd": -22.05,
       "balance_after": 4243.01
+    },
+    {
+      "id": "2026-12-07-GOOGL-4",
+      "ticker": "GOOGL",
+      "setup": "vwap_pullback",
+      "entry": 290.22,
+      "stop": 289.14,
+      "target": 292.38,
+      "shares": 19,
+      "risk_usd": 20.520000000000778,
+      "opened": "2026-12-07",
+      "entry_bar": 16,
+      "note": "Held above VWAP then first pullback into it (bar 14); long on reclaim of 290.21, stop under the dip 289.42.",
+      "exit": 289.14,
+      "closed": "2026-12-07",
+      "reason": "stop",
+      "r_multiple": -1.05,
+      "pnl_usd": -21.55,
+      "balance_after": 4221.46
     }
   ],
   "sessions": [
@@ -2867,6 +2886,15 @@
       ],
       "realized_R": -1.05,
       "actions": "NVDA stop -1.05R",
+      "personality": "turtle"
+    },
+    {
+      "date": "2026-12-07",
+      "trades": [
+        "2026-12-07-GOOGL-4"
+      ],
+      "realized_R": -1.05,
+      "actions": "GOOGL stop -1.05R",
       "personality": "turtle"
     }
   ],

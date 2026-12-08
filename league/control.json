@@ -1480,6 +1480,19 @@
         "No setup = no trade. Most sessions in a two-setup system are correctly boring."
       ],
       "variant": "charter-baseline"
+    },
+    {
+      "date": "2026-12-07",
+      "regime": "SPY 721.14, downtrend (below 20/50); QQQ 644.16, downtrend (below 20/50)",
+      "actions": "No trades. No setup = no trade; sitting out is a position..",
+      "trades": [],
+      "realized_R": 0,
+      "brutality": 2,
+      "brutality_note": "Tape moved 2.3% on average; we were flat. Sitting out is a position.",
+      "lessons": [
+        "No setup = no trade. Most sessions in a two-setup system are correctly boring."
+      ],
+      "variant": "charter-baseline"
     }
   ],
   "skipped_candidates": [
