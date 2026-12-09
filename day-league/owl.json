@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 4067.41,
+    "balance": 4103.14,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 154,
-    "wins": 60,
-    "losses": 94,
-    "win_rate_pct": 39.0,
-    "expectancy_R": -0.133,
-    "total_R": -20.438,
+    "trades_closed": 156,
+    "wins": 61,
+    "losses": 95,
+    "win_rate_pct": 39.1,
+    "expectancy_R": -0.125,
+    "total_R": -19.538,
     "max_drawdown_pct": 25.36
   },
   "open_trades": [],
@@ -2971,6 +2971,44 @@
       "r_multiple": 0.373,
       "pnl_usd": 14.71,
       "balance_after": 4067.41
+    },
+    {
+      "id": "2026-12-08-MSFT-4",
+      "ticker": "MSFT",
+      "setup": "vwap_pullback",
+      "entry": 470.71,
+      "stop": 469.19,
+      "target": 473.75,
+      "shares": 26,
+      "risk_usd": 39.51999999999953,
+      "opened": "2026-12-08",
+      "entry_bar": 36,
+      "note": "Held above VWAP then first pullback into it (bar 31); long on reclaim of 470.70, stop under the dip 469.66.",
+      "exit": 473.75,
+      "closed": "2026-12-08",
+      "reason": "target",
+      "r_multiple": 1.95,
+      "pnl_usd": 77.06,
+      "balance_after": 4144.47
+    },
+    {
+      "id": "2026-12-08-META-5",
+      "ticker": "META",
+      "setup": "vwap_pullback",
+      "entry": 664.82,
+      "stop": 661.54,
+      "target": 671.38,
+      "shares": 12,
+      "risk_usd": 39.36000000000104,
+      "opened": "2026-12-08",
+      "entry_bar": 38,
+      "note": "Held above VWAP then first pullback into it (bar 35); long on reclaim of 664.81, stop under the dip 662.20.",
+      "exit": 661.54,
+      "closed": "2026-12-08",
+      "reason": "stop",
+      "r_multiple": -1.05,
+      "pnl_usd": -41.33,
+      "balance_after": 4103.14
     }
   ],
   "sessions": [
@@ -3939,6 +3977,16 @@
       "trades": [],
       "realized_R": 0,
       "actions": "No trades \u2014 this personality found nothing worth doing.",
+      "personality": "owl"
+    },
+    {
+      "date": "2026-12-08",
+      "trades": [
+        "2026-12-08-MSFT-4",
+        "2026-12-08-META-5"
+      ],
+      "realized_R": 0.9,
+      "actions": "MSFT target +1.95R; META stop -1.05R",
       "personality": "owl"
     }
   ],

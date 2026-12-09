@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 2663.79,
+    "balance": 2687.36,
     "open_risk_R": 0
   },
   "rules": {
@@ -34,12 +34,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 294,
-    "wins": 99,
-    "losses": 195,
-    "win_rate_pct": 33.7,
-    "expectancy_R": -0.21,
-    "total_R": -61.761,
+    "trades_closed": 297,
+    "wins": 101,
+    "losses": 196,
+    "win_rate_pct": 34.0,
+    "expectancy_R": -0.205,
+    "total_R": -60.829,
     "max_drawdown_pct": 50.04
   },
   "open_trades": [],
@@ -5630,6 +5630,63 @@
       "r_multiple": 0.328,
       "pnl_usd": 8.24,
       "balance_after": 2663.79
+    },
+    {
+      "id": "2026-12-08-MSFT-4",
+      "ticker": "MSFT",
+      "setup": "vwap_pullback",
+      "entry": 470.71,
+      "stop": 469.19,
+      "target": 473.75,
+      "shares": 17,
+      "risk_usd": 25.83999999999969,
+      "opened": "2026-12-08",
+      "entry_bar": 36,
+      "note": "Held above VWAP then first pullback into it (bar 31); long on reclaim of 470.70, stop under the dip 469.66.",
+      "exit": 473.75,
+      "closed": "2026-12-08",
+      "reason": "target",
+      "r_multiple": 1.95,
+      "pnl_usd": 50.39,
+      "balance_after": 2714.18
+    },
+    {
+      "id": "2026-12-08-META-5",
+      "ticker": "META",
+      "setup": "vwap_pullback",
+      "entry": 664.82,
+      "stop": 661.54,
+      "target": 671.38,
+      "shares": 8,
+      "risk_usd": 26.24000000000069,
+      "opened": "2026-12-08",
+      "entry_bar": 38,
+      "note": "Held above VWAP then first pullback into it (bar 35); long on reclaim of 664.81, stop under the dip 662.20.",
+      "exit": 661.54,
+      "closed": "2026-12-08",
+      "reason": "stop",
+      "r_multiple": -1.05,
+      "pnl_usd": -27.55,
+      "balance_after": 2686.63
+    },
+    {
+      "id": "2026-12-08-AAPL-2",
+      "ticker": "AAPL",
+      "setup": "orb_long",
+      "entry": 353.56,
+      "stop": 347.81,
+      "target": 365.06,
+      "shares": 4,
+      "risk_usd": 23.0,
+      "opened": "2026-12-08",
+      "entry_bar": 77,
+      "note": "30-min opening range 348.16\u2013353.38; long on the break of 353.38 with volume \u2265 1.2\u00d7 the opening average.",
+      "exit": 354.03,
+      "closed": "2026-12-08",
+      "reason": "eod_flat",
+      "r_multiple": 0.032,
+      "pnl_usd": 0.73,
+      "balance_after": 2687.36
     }
   ],
   "sessions": [
@@ -6975,6 +7032,19 @@
       "lessons": [
         "Replayed 10 tickers on 5-minute bars; 4 trade(s), -2.82R after costs."
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "trades": [
+        "2026-12-08-MSFT-4",
+        "2026-12-08-META-5",
+        "2026-12-08-AAPL-2"
+      ],
+      "realized_R": 0.932,
+      "actions": "MSFT vwap_pullback \u2192 target +1.95R; META vwap_pullback \u2192 stop -1.05R; AAPL orb_long \u2192 eod_flat +0.03R",
+      "lessons": [
+        "Replayed 10 tickers on 5-minute bars; 3 trade(s), +0.93R after costs."
+      ]
     }
   ],
   "skipped_candidates": [
@@ -7441,6 +7511,22 @@
       "entry": 150.22,
       "stop": 149.17,
       "reason": "gapped past trigger (150.73 vs 150.22, >0.25R) \u2014 chasing is not the setup"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "NVDA",
+      "setup": "vwap_pullback",
+      "entry": 130.9,
+      "stop": 130.39,
+      "reason": "gapped past trigger (131.09 vs 130.90, >0.25R) \u2014 chasing is not the setup"
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "TSLA",
+      "setup": "vwap_pullback",
+      "entry": 357.92,
+      "stop": 356.69,
+      "reason": "gapped past trigger (360.36 vs 357.92, >0.25R) \u2014 chasing is not the setup"
     }
   ]
 }
