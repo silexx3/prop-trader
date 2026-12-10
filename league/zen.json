@@ -1396,6 +1396,19 @@
         "Skipped 2 candidate(s) and logged them: skips are data too."
       ],
       "variant": "charter-baseline"
+    },
+    {
+      "date": "2026-12-09",
+      "regime": "SPY 724.75, downtrend (below 20/50); QQQ 653.69, downtrend (below 20/50)",
+      "actions": "AAPL ma_pullback candidate skipped; INDA ma_pullback candidate skipped.",
+      "trades": [],
+      "realized_R": 0,
+      "brutality": 2,
+      "brutality_note": "Tape moved 1.5% on average; we were flat. Sitting out is a position.",
+      "lessons": [
+        "Skipped 2 candidate(s) and logged them: skips are data too."
+      ],
+      "variant": "charter-baseline"
     }
   ],
   "skipped_candidates": [
@@ -4598,6 +4611,22 @@
       "entry": 53.52,
       "stop": 51.93,
       "reason": "regime off \u2014 SPY 724.36 below its 50-day SMA 752.06; longs stand down"
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "AAPL",
+      "setup": "ma_pullback",
+      "entry": 353.85,
+      "stop": 343.03,
+      "reason": "regime off \u2014 SPY 724.75 below its 50-day SMA 751.28; longs stand down"
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "INDA",
+      "setup": "ma_pullback",
+      "entry": 53.26,
+      "stop": 52.08,
+      "reason": "regime off \u2014 SPY 724.75 below its 50-day SMA 751.28; longs stand down"
     }
   ]
 }
