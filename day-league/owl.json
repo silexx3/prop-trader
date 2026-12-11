@@ -4036,6 +4036,13 @@
       "realized_R": -2.1,
       "actions": "NVDA stop -1.05R; QQQ stop -1.05R",
       "personality": "owl"
+    },
+    {
+      "date": "2026-12-10",
+      "trades": [],
+      "realized_R": 0,
+      "actions": "No trades \u2014 this personality found nothing worth doing.",
+      "personality": "owl"
     }
   ],
   "skipped_candidates": [

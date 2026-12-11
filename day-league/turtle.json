@@ -2952,6 +2952,13 @@
       "realized_R": -1.05,
       "actions": "NVDA stop -1.05R",
       "personality": "turtle"
+    },
+    {
+      "date": "2026-12-10",
+      "trades": [],
+      "realized_R": 0,
+      "actions": "No trades \u2014 this personality found nothing worth doing.",
+      "personality": "turtle"
     }
   ],
   "skipped_candidates": [

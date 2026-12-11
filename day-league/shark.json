@@ -8254,6 +8254,13 @@
       "realized_R": -3.15,
       "actions": "NVDA stop -1.05R; QQQ stop -1.05R; AMD stop -1.05R",
       "personality": "shark"
+    },
+    {
+      "date": "2026-12-10",
+      "trades": [],
+      "realized_R": 0,
+      "actions": "No trades \u2014 this personality found nothing worth doing.",
+      "personality": "shark"
     }
   ],
   "skipped_candidates": [
