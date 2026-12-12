@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 4238.04,
+    "balance": 4245.18,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 103,
-    "wins": 30,
+    "trades_closed": 104,
+    "wins": 31,
     "losses": 73,
-    "win_rate_pct": 29.1,
-    "expectancy_R": -0.329,
-    "total_R": -33.903,
+    "win_rate_pct": 29.8,
+    "expectancy_R": -0.322,
+    "total_R": -33.468,
     "max_drawdown_pct": 16.57
   },
   "open_trades": [],
@@ -2002,6 +2002,25 @@
       "r_multiple": -1.05,
       "pnl_usd": -21.95,
       "balance_after": 4238.04
+    },
+    {
+      "id": "2026-12-11-AMD-6",
+      "ticker": "AMD",
+      "setup": "vwap_pullback",
+      "entry": 415.5,
+      "stop": 407.29,
+      "target": 431.92,
+      "shares": 2,
+      "risk_usd": 16.41999999999996,
+      "opened": "2026-12-11",
+      "entry_bar": 12,
+      "note": "Held above VWAP then first pullback into it (bar 10); long on reclaim of 415.49, stop under the dip 407.70.",
+      "exit": 419.48,
+      "closed": "2026-12-11",
+      "reason": "eod_flat",
+      "r_multiple": 0.435,
+      "pnl_usd": 7.14,
+      "balance_after": 4245.18
     }
   ],
   "sessions": [
@@ -2959,6 +2978,15 @@
       "realized_R": 0,
       "actions": "No trades \u2014 this personality found nothing worth doing.",
       "personality": "turtle"
+    },
+    {
+      "date": "2026-12-11",
+      "trades": [
+        "2026-12-11-AMD-6"
+      ],
+      "realized_R": 0.435,
+      "actions": "AMD eod_flat +0.43R",
+      "personality": "turtle"
     }
   ],
   "skipped_candidates": [
@@ -3113,6 +3141,14 @@
       "entry": 281.53,
       "stop": 279.79,
       "reason": "gapped past trigger (282.42 vs 281.53, >0.25R) \u2014 chasing is not the setup"
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "META",
+      "setup": "vwap_pullback",
+      "entry": 672.32,
+      "stop": 668.01,
+      "reason": "gapped past trigger (675.13 vs 672.32, >0.25R) \u2014 chasing is not the setup"
     }
   ]
 }

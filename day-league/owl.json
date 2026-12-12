@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 4017.49,
+    "balance": 4107.41,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 158,
-    "wins": 61,
+    "trades_closed": 160,
+    "wins": 63,
     "losses": 97,
-    "win_rate_pct": 38.6,
-    "expectancy_R": -0.137,
-    "total_R": -21.638,
+    "win_rate_pct": 39.4,
+    "expectancy_R": -0.12,
+    "total_R": -19.253,
     "max_drawdown_pct": 25.36
   },
   "open_trades": [],
@@ -3047,6 +3047,44 @@
       "r_multiple": -1.05,
       "pnl_usd": -35.97,
       "balance_after": 4017.49
+    },
+    {
+      "id": "2026-12-11-META-5",
+      "ticker": "META",
+      "setup": "vwap_pullback",
+      "entry": 672.32,
+      "stop": 668.01,
+      "target": 680.94,
+      "shares": 9,
+      "risk_usd": 38.79000000000053,
+      "opened": "2026-12-11",
+      "entry_bar": 10,
+      "note": "Held above VWAP then first pullback into it (bar 9); long on reclaim of 672.31, stop under the dip 668.68.",
+      "exit": 680.94,
+      "closed": "2026-12-11",
+      "reason": "target",
+      "r_multiple": 1.95,
+      "pnl_usd": 75.64,
+      "balance_after": 4093.13
+    },
+    {
+      "id": "2026-12-11-AMD-6",
+      "ticker": "AMD",
+      "setup": "vwap_pullback",
+      "entry": 415.5,
+      "stop": 407.29,
+      "target": 431.92,
+      "shares": 4,
+      "risk_usd": 32.83999999999992,
+      "opened": "2026-12-11",
+      "entry_bar": 11,
+      "note": "Held above VWAP then first pullback into it (bar 10); long on reclaim of 415.49, stop under the dip 407.70.",
+      "exit": 419.48,
+      "closed": "2026-12-11",
+      "reason": "eod_flat",
+      "r_multiple": 0.435,
+      "pnl_usd": 14.28,
+      "balance_after": 4107.41
     }
   ],
   "sessions": [
@@ -4042,6 +4080,16 @@
       "trades": [],
       "realized_R": 0,
       "actions": "No trades \u2014 this personality found nothing worth doing.",
+      "personality": "owl"
+    },
+    {
+      "date": "2026-12-11",
+      "trades": [
+        "2026-12-11-META-5",
+        "2026-12-11-AMD-6"
+      ],
+      "realized_R": 2.385,
+      "actions": "META target +1.95R; AMD eod_flat +0.43R",
       "personality": "owl"
     }
   ],
