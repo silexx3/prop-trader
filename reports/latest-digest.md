@@ -1,8 +1,8 @@
-# 📰 Week 2026-W50 — Prop Trader digest
-*Covering 2026-11-30 → 2026-12-07. Simulation only — no real money.*
+# 📰 Week 2026-W51 — Prop Trader digest
+*Covering 2026-12-07 → 2026-12-14. Simulation only — no real money.*
 
 ## 🌍 Market Intelligence
-Regime as of 2026-12-05: **risk-off**.
+Regime as of 2026-12-12: **risk-off**.
 
 ## 🏆 League standings
 | account | balance | expectancy | trades |
@@ -17,23 +17,28 @@ Regime as of 2026-12-05: **risk-off**.
 ### 👑 Swing (charter)
 Balance **$5,061.01** · lifetime expectancy **0.236** (95% CI -1.25R…+1.72R) over 7 trades.
 This week: no closed trades. Sitting out is a position.
-Discipline: 2 candidate(s) declined (guards, caps, and rules doing their job).
+Discipline: 5 candidate(s) declined (guards, caps, and rules doing their job).
 
 ### ⚡ Day lane
-Balance **$2,737.16** · lifetime expectancy **-0.203** (95% CI -0.33R…-0.08R) over 290 trades.
-This week: **9 closed trades, +4.90R ($+112.91)**.
-- 2026-11-30 AMD `vwap_pullback` → stop **-1.05R**
-- 2026-11-30 NVDA `vwap_pullback` → target **+2.31R**
-- 2026-11-30 META `vwap_pullback` → target **+1.95R**
-- 2026-11-30 SPY `orb_long` → eod_flat **-0.49R**
-- 2026-12-03 AMD `vwap_pullback` → target **+1.95R**
-- 2026-12-03 TSLA `vwap_pullback` → target **+1.95R**
-- 2026-12-03 AAPL `vwap_pullback` → stop **-1.05R**
-- 2026-12-03 QQQ `orb_long` → eod_flat **+0.37R**
-- 2026-12-04 NVDA `vwap_pullback` → stop **-1.05R**
+Balance **$2,773.31** · lifetime expectancy **-0.19** (95% CI -0.31R…-0.07R) over 304 trades.
+This week: **14 closed trades, +1.25R ($+36.15)**.
+- 2026-12-07 GOOGL `vwap_pullback` → stop **-1.05R**
+- 2026-12-07 META `vwap_pullback` → stop **-1.05R**
+- 2026-12-07 AMD `vwap_pullback` → stop **-1.05R**
+- 2026-12-07 TSLA `vwap_pullback` → eod_flat **+0.33R**
+- 2026-12-08 MSFT `vwap_pullback` → target **+1.95R**
+- 2026-12-08 META `vwap_pullback` → stop **-1.05R**
+- 2026-12-08 AAPL `orb_long` → eod_flat **+0.03R**
+- 2026-12-09 NVDA `vwap_pullback` → stop **-1.05R**
+- 2026-12-09 QQQ `orb_long` → stop **-1.05R**
+- 2026-12-09 AMD `vwap_pullback` → stop **-1.05R**
+- 2026-12-11 META `vwap_pullback` → target **+1.95R**
+- 2026-12-11 TSLA `vwap_pullback` → target **+1.95R**
+- 2026-12-11 GOOGL `vwap_pullback` → target **+1.95R**
+- 2026-12-11 AMD `vwap_pullback` → eod_flat **+0.43R**
 Discipline: 2 candidate(s) declined (guards, caps, and rules doing their job).
 
 ## 🧠 Practice Lab
-4 practice run(s) this week, 108 banked all-time.
-Current leader: **pullback-deep-swing** at 0.376R over 1898 practice trades.
+5 practice run(s) this week, 113 banked all-time.
+Current leader: **pullback-deep-swing** at 0.376R over 1992 practice trades.
 No variant has met the promotion bar yet — the bar is the point.
