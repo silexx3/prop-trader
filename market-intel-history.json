@@ -446,5 +446,9 @@
   {
     "date": "2026-12-12",
     "regime": "risk-off"
+  },
+  {
+    "date": "2026-12-15",
+    "regime": "risk-off"
   }
 ]
