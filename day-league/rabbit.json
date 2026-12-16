@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 4496.18,
+    "balance": 4557.22,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 232,
-    "wins": 92,
+    "trades_closed": 233,
+    "wins": 93,
     "losses": 140,
-    "win_rate_pct": 39.7,
-    "expectancy_R": -0.065,
-    "total_R": -15.087,
+    "win_rate_pct": 39.9,
+    "expectancy_R": -0.056,
+    "total_R": -13.137,
     "max_drawdown_pct": 16.76
   },
   "open_trades": [],
@@ -4453,6 +4453,25 @@
       "r_multiple": -0.396,
       "pnl_usd": -13.34,
       "balance_after": 4496.18
+    },
+    {
+      "id": "2026-12-15-AMD-8",
+      "ticker": "AMD",
+      "setup": "vwap_pullback",
+      "entry": 414.4,
+      "stop": 411.27,
+      "target": 420.66,
+      "shares": 10,
+      "risk_usd": 31.299999999999955,
+      "opened": "2026-12-15",
+      "entry_bar": 28,
+      "note": "Held above VWAP then first pullback into it (bar 24); long on reclaim of 414.39, stop under the dip 411.68.",
+      "exit": 420.66,
+      "closed": "2026-12-15",
+      "reason": "target",
+      "r_multiple": 1.95,
+      "pnl_usd": 61.04,
+      "balance_after": 4557.22
     }
   ],
   "sessions": [
@@ -5540,6 +5559,15 @@
       ],
       "realized_R": 1.989,
       "actions": "META target +1.95R; AMD eod_flat +0.43R; MSFT eod_flat -0.40R",
+      "personality": "rabbit"
+    },
+    {
+      "date": "2026-12-15",
+      "trades": [
+        "2026-12-15-AMD-8"
+      ],
+      "realized_R": 1.95,
+      "actions": "AMD target +1.95R",
       "personality": "rabbit"
     }
   ],

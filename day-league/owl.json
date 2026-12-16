@@ -4091,6 +4091,13 @@
       "realized_R": 2.385,
       "actions": "META target +1.95R; AMD eod_flat +0.43R",
       "personality": "owl"
+    },
+    {
+      "date": "2026-12-15",
+      "trades": [],
+      "realized_R": 0,
+      "actions": "No trades \u2014 this personality found nothing worth doing.",
+      "personality": "owl"
     }
   ],
   "skipped_candidates": [
