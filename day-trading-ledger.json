@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 2793.79,
+    "balance": 2828.87,
     "open_risk_R": 0
   },
   "rules": {
@@ -34,12 +34,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 306,
-    "wins": 106,
-    "losses": 200,
-    "win_rate_pct": 34.6,
-    "expectancy_R": -0.186,
-    "total_R": -56.794,
+    "trades_closed": 310,
+    "wins": 108,
+    "losses": 202,
+    "win_rate_pct": 34.8,
+    "expectancy_R": -0.179,
+    "total_R": -55.527,
     "max_drawdown_pct": 50.04
   },
   "open_trades": [],
@@ -5858,6 +5858,82 @@
       "r_multiple": 1.95,
       "pnl_usd": 48.83,
       "balance_after": 2793.79
+    },
+    {
+      "id": "2026-12-16-AMZN-4",
+      "ticker": "AMZN",
+      "setup": "vwap_pullback",
+      "entry": 248.11,
+      "stop": 247.07,
+      "target": 250.19,
+      "shares": 26,
+      "risk_usd": 27.040000000000532,
+      "opened": "2026-12-16",
+      "entry_bar": 17,
+      "note": "Held above VWAP then first pullback into it (bar 11); long on reclaim of 248.10, stop under the dip 247.32.",
+      "exit": 247.07,
+      "closed": "2026-12-16",
+      "reason": "stop",
+      "r_multiple": -1.05,
+      "pnl_usd": -28.39,
+      "balance_after": 2765.4
+    },
+    {
+      "id": "2026-12-16-AMD-6",
+      "ticker": "AMD",
+      "setup": "vwap_pullback",
+      "entry": 440.0,
+      "stop": 437.51,
+      "target": 444.98,
+      "shares": 11,
+      "risk_usd": 27.3900000000001,
+      "opened": "2026-12-16",
+      "entry_bar": 42,
+      "note": "Held above VWAP then first pullback into it (bar 41); long on reclaim of 439.99, stop under the dip 437.95.",
+      "exit": 444.98,
+      "closed": "2026-12-16",
+      "reason": "target",
+      "r_multiple": 1.95,
+      "pnl_usd": 53.41,
+      "balance_after": 2818.81
+    },
+    {
+      "id": "2026-12-16-SPY-0",
+      "ticker": "SPY",
+      "setup": "orb_long",
+      "entry": 693.0999755859375,
+      "stop": 687.64,
+      "target": 702.94,
+      "shares": 5,
+      "risk_usd": 25.500000000000114,
+      "opened": "2026-12-16",
+      "entry_bar": 33,
+      "note": "30-min opening range 688.33\u2013692.39; long on the break of 692.39 with volume \u2265 1.2\u00d7 the opening average.",
+      "exit": 696.09,
+      "closed": "2026-12-16",
+      "reason": "eod_flat",
+      "r_multiple": 0.498,
+      "pnl_usd": 13.68,
+      "balance_after": 2832.49
+    },
+    {
+      "id": "2026-12-16-AAPL-2",
+      "ticker": "AAPL",
+      "setup": "orb_long",
+      "entry": 326.81,
+      "stop": 322.88,
+      "target": 334.67,
+      "shares": 7,
+      "risk_usd": 27.510000000000048,
+      "opened": "2026-12-16",
+      "entry_bar": 77,
+      "note": "30-min opening range 323.20\u2013326.65; long on the break of 326.65 with volume \u2265 1.2\u00d7 the opening average.",
+      "exit": 326.49,
+      "closed": "2026-12-16",
+      "reason": "eod_flat",
+      "r_multiple": -0.131,
+      "pnl_usd": -3.62,
+      "balance_after": 2828.87
     }
   ],
   "sessions": [
@@ -7264,6 +7340,20 @@
       "lessons": [
         "Replayed 10 tickers on 5-minute bars; 2 trade(s), +0.90R after costs."
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "trades": [
+        "2026-12-16-AMZN-4",
+        "2026-12-16-AMD-6",
+        "2026-12-16-SPY-0",
+        "2026-12-16-AAPL-2"
+      ],
+      "realized_R": 1.267,
+      "actions": "AMZN vwap_pullback \u2192 stop -1.05R; AMD vwap_pullback \u2192 target +1.95R; SPY orb_long \u2192 eod_flat +0.50R; AAPL orb_long \u2192 eod_flat -0.13R",
+      "lessons": [
+        "Replayed 10 tickers on 5-minute bars; 4 trade(s), +1.27R after costs."
+      ]
     }
   ],
   "skipped_candidates": [
@@ -7746,6 +7836,22 @@
       "entry": 357.92,
       "stop": 356.69,
       "reason": "gapped past trigger (360.36 vs 357.92, >0.25R) \u2014 chasing is not the setup"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "TSLA",
+      "setup": "vwap_pullback",
+      "entry": 362.96,
+      "stop": 361.54,
+      "reason": "gapped past trigger (363.43 vs 362.96, >0.25R) \u2014 chasing is not the setup"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "QQQ",
+      "setup": "orb_long",
+      "entry": 636.64,
+      "stop": 629.99,
+      "reason": "gapped past trigger (641.24 vs 636.64, >0.25R) \u2014 chasing is not the setup"
     }
   ]
 }

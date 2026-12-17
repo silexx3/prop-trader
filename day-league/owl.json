@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 4107.41,
+    "balance": 4208.38,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 160,
-    "wins": 63,
+    "trades_closed": 162,
+    "wins": 65,
     "losses": 97,
-    "win_rate_pct": 39.4,
-    "expectancy_R": -0.12,
-    "total_R": -19.253,
+    "win_rate_pct": 40.1,
+    "expectancy_R": -0.104,
+    "total_R": -16.805,
     "max_drawdown_pct": 25.36
   },
   "open_trades": [],
@@ -3085,6 +3085,44 @@
       "r_multiple": 0.435,
       "pnl_usd": 14.28,
       "balance_after": 4107.41
+    },
+    {
+      "id": "2026-12-16-AMZN-4",
+      "ticker": "AMZN",
+      "setup": "vwap_pullback",
+      "entry": 248.11,
+      "stop": 247.07,
+      "target": 250.19,
+      "shares": 39,
+      "risk_usd": 40.5600000000008,
+      "opened": "2026-12-16",
+      "entry_bar": 27,
+      "note": "Held above VWAP then first pullback into it (bar 11); long on reclaim of 248.10, stop under the dip 247.32.",
+      "exit": 250.19,
+      "closed": "2026-12-16",
+      "reason": "target",
+      "r_multiple": 1.95,
+      "pnl_usd": 79.09,
+      "balance_after": 4186.5
+    },
+    {
+      "id": "2026-12-16-SPY-0",
+      "ticker": "SPY",
+      "setup": "orb_long",
+      "entry": 693.0999755859375,
+      "stop": 687.64,
+      "target": 702.94,
+      "shares": 8,
+      "risk_usd": 40.80000000000018,
+      "opened": "2026-12-16",
+      "entry_bar": 33,
+      "note": "30-min opening range 688.33\u2013692.39; long on the break of 692.39 with volume \u2265 1.2\u00d7 the opening average.",
+      "exit": 696.09,
+      "closed": "2026-12-16",
+      "reason": "eod_flat",
+      "r_multiple": 0.498,
+      "pnl_usd": 21.88,
+      "balance_after": 4208.38
     }
   ],
   "sessions": [
@@ -4097,6 +4135,16 @@
       "trades": [],
       "realized_R": 0,
       "actions": "No trades \u2014 this personality found nothing worth doing.",
+      "personality": "owl"
+    },
+    {
+      "date": "2026-12-16",
+      "trades": [
+        "2026-12-16-AMZN-4",
+        "2026-12-16-SPY-0"
+      ],
+      "realized_R": 2.448,
+      "actions": "AMZN target +1.95R; SPY eod_flat +0.50R",
       "personality": "owl"
     }
   ],
