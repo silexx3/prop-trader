@@ -1461,6 +1461,19 @@
         "Skipped 2 candidate(s) and logged them: skips are data too."
       ],
       "variant": "charter-baseline"
+    },
+    {
+      "date": "2026-12-17",
+      "regime": "SPY 719.14, bounce attempt (above 20, below 50); QQQ 667.39, bounce attempt (above 20, below 50)",
+      "actions": "SPY base_breakout candidate skipped; INDA ma_pullback candidate skipped.",
+      "trades": [],
+      "realized_R": 0,
+      "brutality": 3,
+      "brutality_note": "Tape moved 4.4% on average; we were flat. Sitting out is a position.",
+      "lessons": [
+        "Skipped 2 candidate(s) and logged them: skips are data too."
+      ],
+      "variant": "charter-baseline"
     }
   ],
   "skipped_candidates": [
@@ -4743,6 +4756,22 @@
       "entry": 53.39,
       "stop": 52.22,
       "reason": "regime off \u2014 SPY 688.57 below its 50-day SMA 745.75; longs stand down"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "SPY",
+      "setup": "base_breakout",
+      "entry": 742.06,
+      "stop": 686.38,
+      "reason": "regime off \u2014 SPY 719.14 below its 50-day SMA 742.93; longs stand down"
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "INDA",
+      "setup": "ma_pullback",
+      "entry": 53.08,
+      "stop": 52.22,
+      "reason": "regime off \u2014 SPY 719.14 below its 50-day SMA 742.93; longs stand down"
     }
   ]
 }

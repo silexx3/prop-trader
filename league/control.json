@@ -1571,6 +1571,19 @@
         "No setup = no trade. Most sessions in a two-setup system are correctly boring."
       ],
       "variant": "charter-baseline"
+    },
+    {
+      "date": "2026-12-17",
+      "regime": "SPY 719.14, bounce attempt (above 20, below 50); QQQ 667.39, bounce attempt (above 20, below 50)",
+      "actions": "SPY base_breakout candidate skipped.",
+      "trades": [],
+      "realized_R": 0,
+      "brutality": 3,
+      "brutality_note": "Tape moved 4.4% on average; we were flat. Sitting out is a position.",
+      "lessons": [
+        "Skipped 1 candidate(s) and logged them: skips are data too."
+      ],
+      "variant": "charter-baseline"
     }
   ],
   "skipped_candidates": [
@@ -3949,6 +3962,14 @@
       "entry": 776.42,
       "stop": 714.22,
       "reason": "blocked by rules: Stop is too wide: risking $49.83 at $62.20/share buys 0 shares."
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "SPY",
+      "setup": "base_breakout",
+      "entry": 742.06,
+      "stop": 686.38,
+      "reason": "blocked by rules: Max 2 positions: 2 open + 0 pending already."
     }
   ]
 }
