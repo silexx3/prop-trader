@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 1769.89,
+    "balance": 1926.92,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 383,
-    "wins": 141,
+    "trades_closed": 387,
+    "wins": 145,
     "losses": 242,
-    "win_rate_pct": 36.8,
-    "expectancy_R": -0.123,
-    "total_R": -46.996,
+    "win_rate_pct": 37.5,
+    "expectancy_R": -0.11,
+    "total_R": -42.498,
     "max_drawdown_pct": 76.68
   },
   "open_trades": [],
@@ -7322,6 +7322,82 @@
       "r_multiple": 0.932,
       "pnl_usd": 25.46,
       "balance_after": 1769.89
+    },
+    {
+      "id": "2026-12-18-NVDA-7",
+      "ticker": "NVDA",
+      "setup": "vwap_pullback",
+      "entry": 137.01,
+      "stop": 136.32,
+      "target": 138.39,
+      "shares": 51,
+      "risk_usd": 35.189999999999884,
+      "opened": "2026-12-18",
+      "entry_bar": 18,
+      "note": "Held above VWAP then first pullback into it (bar 17); long on reclaim of 137.00, stop under the dip 136.46.",
+      "exit": 138.39,
+      "closed": "2026-12-18",
+      "reason": "target",
+      "r_multiple": 1.95,
+      "pnl_usd": 68.62,
+      "balance_after": 1838.51
+    },
+    {
+      "id": "2026-12-18-QQQ-1",
+      "ticker": "QQQ",
+      "setup": "orb_long",
+      "entry": 669.5,
+      "stop": 662.67,
+      "target": 683.1,
+      "shares": 5,
+      "risk_usd": 34.050000000000296,
+      "opened": "2026-12-18",
+      "entry_bar": 12,
+      "note": "30-min opening range 663.34\u2013669.15; long on the break of 669.15 with volume \u2265 1.2\u00d7 the opening average.",
+      "exit": 677.8,
+      "closed": "2026-12-18",
+      "reason": "eod_flat",
+      "r_multiple": 1.165,
+      "pnl_usd": 39.8,
+      "balance_after": 1878.31
+    },
+    {
+      "id": "2026-12-18-TSLA-6",
+      "ticker": "TSLA",
+      "setup": "vwap_pullback",
+      "entry": 389.01,
+      "stop": 384.88,
+      "target": 397.27,
+      "shares": 8,
+      "risk_usd": 33.039999999999964,
+      "opened": "2026-12-18",
+      "entry_bar": 15,
+      "note": "Held above VWAP then first pullback into it (bar 12); long on reclaim of 389.00, stop under the dip 385.27.",
+      "exit": 393.33,
+      "closed": "2026-12-18",
+      "reason": "eod_flat",
+      "r_multiple": 0.996,
+      "pnl_usd": 32.91,
+      "balance_after": 1911.22
+    },
+    {
+      "id": "2026-12-18-MSFT-2",
+      "ticker": "MSFT",
+      "setup": "orb_long",
+      "entry": 449.27191162109375,
+      "stop": 441.34,
+      "target": 461.05,
+      "shares": 5,
+      "risk_usd": 32.85000000000025,
+      "opened": "2026-12-18",
+      "entry_bar": 51,
+      "note": "30-min opening range 441.78\u2013447.69; long on the break of 447.69 with volume \u2265 1.2\u00d7 the opening average.",
+      "exit": 452.74,
+      "closed": "2026-12-18",
+      "reason": "eod_flat",
+      "r_multiple": 0.387,
+      "pnl_usd": 15.7,
+      "balance_after": 1926.92
     }
   ],
   "sessions": [
@@ -8593,6 +8669,18 @@
       "realized_R": 2.04,
       "actions": "AAPL eod_flat +0.27R; SPY eod_flat +0.84R; QQQ eod_flat +0.93R",
       "personality": "shark"
+    },
+    {
+      "date": "2026-12-18",
+      "trades": [
+        "2026-12-18-NVDA-7",
+        "2026-12-18-QQQ-1",
+        "2026-12-18-TSLA-6",
+        "2026-12-18-MSFT-2"
+      ],
+      "realized_R": 4.498,
+      "actions": "NVDA target +1.95R; QQQ eod_flat +1.17R; TSLA eod_flat +1.00R; MSFT eod_flat +0.39R",
+      "personality": "shark"
     }
   ],
   "skipped_candidates": [
@@ -9019,6 +9107,22 @@
       "entry": 636.64,
       "stop": 629.99,
       "reason": "gapped past trigger (641.24 vs 636.64, >0.35R) \u2014 chasing is not the setup"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "SPY",
+      "setup": "orb_long",
+      "entry": 720.01,
+      "stop": 713.98,
+      "reason": "gapped past trigger (722.16 vs 720.01, >0.35R) \u2014 chasing is not the setup"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "AMD",
+      "setup": "vwap_pullback",
+      "entry": 503.5,
+      "stop": 501.12,
+      "reason": "gapped past trigger (505.41 vs 503.50, >0.35R) \u2014 chasing is not the setup"
     }
   ]
 }

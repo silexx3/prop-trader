@@ -1584,6 +1584,19 @@
         "Skipped 1 candidate(s) and logged them: skips are data too."
       ],
       "variant": "charter-baseline"
+    },
+    {
+      "date": "2026-12-18",
+      "regime": "SPY 727.39, bounce attempt (above 20, below 50); QQQ 677.90, bounce attempt (above 20, below 50)",
+      "actions": "SPY base_breakout candidate skipped.",
+      "trades": [],
+      "realized_R": 0,
+      "brutality": 2,
+      "brutality_note": "Tape moved 1.5% on average; we were flat. Sitting out is a position.",
+      "lessons": [
+        "Skipped 1 candidate(s) and logged them: skips are data too."
+      ],
+      "variant": "charter-baseline"
     }
   ],
   "skipped_candidates": [
@@ -3965,6 +3978,14 @@
     },
     {
       "date": "2026-12-17",
+      "ticker": "SPY",
+      "setup": "base_breakout",
+      "entry": 742.06,
+      "stop": 686.38,
+      "reason": "blocked by rules: Max 2 positions: 2 open + 0 pending already."
+    },
+    {
+      "date": "2026-12-18",
       "ticker": "SPY",
       "setup": "base_breakout",
       "entry": 742.06,

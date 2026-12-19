@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 4610.72,
+    "balance": 4683.43,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 237,
-    "wins": 97,
+    "trades_closed": 239,
+    "wins": 99,
     "losses": 140,
-    "win_rate_pct": 40.9,
-    "expectancy_R": -0.048,
-    "total_R": -11.489,
+    "win_rate_pct": 41.4,
+    "expectancy_R": -0.039,
+    "total_R": -9.328,
     "max_drawdown_pct": 16.76
   },
   "open_trades": [],
@@ -4548,6 +4548,44 @@
       "r_multiple": 0.84,
       "pnl_usd": 26.68,
       "balance_after": 4610.72
+    },
+    {
+      "id": "2026-12-18-QQQ-1",
+      "ticker": "QQQ",
+      "setup": "orb_long",
+      "entry": 669.5,
+      "stop": 662.67,
+      "target": 683.1,
+      "shares": 5,
+      "risk_usd": 34.050000000000296,
+      "opened": "2026-12-18",
+      "entry_bar": 12,
+      "note": "30-min opening range 663.34\u2013669.15; long on the break of 669.15 with volume \u2265 1.0\u00d7 the opening average.",
+      "exit": 677.8,
+      "closed": "2026-12-18",
+      "reason": "eod_flat",
+      "r_multiple": 1.165,
+      "pnl_usd": 39.8,
+      "balance_after": 4650.52
+    },
+    {
+      "id": "2026-12-18-TSLA-9",
+      "ticker": "TSLA",
+      "setup": "vwap_pullback",
+      "entry": 389.01,
+      "stop": 384.88,
+      "target": 397.27,
+      "shares": 8,
+      "risk_usd": 33.039999999999964,
+      "opened": "2026-12-18",
+      "entry_bar": 15,
+      "note": "Held above VWAP then first pullback into it (bar 12); long on reclaim of 389.00, stop under the dip 385.27.",
+      "exit": 393.33,
+      "closed": "2026-12-18",
+      "reason": "eod_flat",
+      "r_multiple": 0.996,
+      "pnl_usd": 32.91,
+      "balance_after": 4683.43
     }
   ],
   "sessions": [
@@ -5665,6 +5703,16 @@
       "realized_R": 1.108,
       "actions": "AAPL eod_flat +0.27R; SPY eod_flat +0.84R",
       "personality": "rabbit"
+    },
+    {
+      "date": "2026-12-18",
+      "trades": [
+        "2026-12-18-QQQ-1",
+        "2026-12-18-TSLA-9"
+      ],
+      "realized_R": 2.161,
+      "actions": "QQQ eod_flat +1.17R; TSLA eod_flat +1.00R",
+      "personality": "rabbit"
     }
   ],
   "skipped_candidates": [
@@ -6235,6 +6283,14 @@
       "entry": 258.79,
       "stop": 255.41,
       "reason": "gapped past trigger (260.24 vs 258.79, >0.25R) \u2014 chasing is not the setup"
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "SPY",
+      "setup": "orb_long",
+      "entry": 720.01,
+      "stop": 713.98,
+      "reason": "gapped past trigger (722.16 vs 720.01, >0.25R) \u2014 chasing is not the setup"
     }
   ]
 }
