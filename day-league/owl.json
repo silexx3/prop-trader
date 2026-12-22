@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 4341.36,
+    "balance": 4333.71,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 166,
+    "trades_closed": 167,
     "wins": 69,
-    "losses": 97,
-    "win_rate_pct": 41.6,
+    "losses": 98,
+    "win_rate_pct": 41.3,
     "expectancy_R": -0.082,
-    "total_R": -13.536,
+    "total_R": -13.712,
     "max_drawdown_pct": 25.36
   },
   "open_trades": [],
@@ -3199,6 +3199,25 @@
       "r_multiple": 0.996,
       "pnl_usd": 41.13,
       "balance_after": 4341.36
+    },
+    {
+      "id": "2026-12-21-AMZN-3",
+      "ticker": "AMZN",
+      "setup": "orb_long",
+      "entry": 269.8399963378906,
+      "stop": 267.1,
+      "target": 275.08,
+      "shares": 16,
+      "risk_usd": 42.55999999999949,
+      "opened": "2026-12-21",
+      "entry_bar": 77,
+      "note": "30-min opening range 267.37\u2013269.63; long on the break of 269.63 with volume \u2265 1.2\u00d7 the opening average.",
+      "exit": 269.495,
+      "closed": "2026-12-21",
+      "reason": "eod_flat",
+      "r_multiple": -0.176,
+      "pnl_usd": -7.65,
+      "balance_after": 4333.71
     }
   ],
   "sessions": [
@@ -4242,6 +4261,15 @@
       "realized_R": 2.161,
       "actions": "QQQ eod_flat +1.17R; TSLA eod_flat +1.00R",
       "personality": "owl"
+    },
+    {
+      "date": "2026-12-21",
+      "trades": [
+        "2026-12-21-AMZN-3"
+      ],
+      "realized_R": -0.176,
+      "actions": "AMZN eod_flat -0.18R",
+      "personality": "owl"
     }
   ],
   "skipped_candidates": [
@@ -4556,6 +4584,14 @@
       "entry": 720.01,
       "stop": 713.98,
       "reason": "gapped past trigger (722.16 vs 720.01, >0.25R) \u2014 chasing is not the setup"
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "AAPL",
+      "setup": "vwap_pullback",
+      "entry": 340.99,
+      "stop": 339.85,
+      "reason": "gapped past trigger (341.46 vs 340.99, >0.25R) \u2014 chasing is not the setup"
     }
   ]
 }

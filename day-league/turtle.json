@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 4300.81,
+    "balance": 4282.23,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 108,
+    "trades_closed": 109,
     "wins": 34,
-    "losses": 74,
-    "win_rate_pct": 31.5,
-    "expectancy_R": -0.282,
-    "total_R": -30.471,
+    "losses": 75,
+    "win_rate_pct": 31.2,
+    "expectancy_R": -0.289,
+    "total_R": -31.521,
     "max_drawdown_pct": 16.57
   },
   "open_trades": [],
@@ -2097,6 +2097,25 @@
       "r_multiple": 1.165,
       "pnl_usd": 23.88,
       "balance_after": 4300.81
+    },
+    {
+      "id": "2026-12-21-MSFT-2",
+      "ticker": "MSFT",
+      "setup": "orb_long",
+      "entry": 464.89,
+      "stop": 458.99,
+      "target": 476.69,
+      "shares": 3,
+      "risk_usd": 17.699999999999932,
+      "opened": "2026-12-21",
+      "entry_bar": 22,
+      "note": "30-min opening range 459.45\u2013464.66; long on the break of 464.66 with volume \u2265 1.2\u00d7 the opening average.",
+      "exit": 458.99,
+      "closed": "2026-12-21",
+      "reason": "stop",
+      "r_multiple": -1.05,
+      "pnl_usd": -18.58,
+      "balance_after": 4282.23
     }
   ],
   "sessions": [
@@ -3098,6 +3117,15 @@
       ],
       "realized_R": 1.165,
       "actions": "QQQ eod_flat +1.17R",
+      "personality": "turtle"
+    },
+    {
+      "date": "2026-12-21",
+      "trades": [
+        "2026-12-21-MSFT-2"
+      ],
+      "realized_R": -1.05,
+      "actions": "MSFT stop -1.05R",
       "personality": "turtle"
     }
   ],

@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 4683.43,
+    "balance": 4643.29,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 239,
+    "trades_closed": 242,
     "wins": 99,
-    "losses": 140,
-    "win_rate_pct": 41.4,
-    "expectancy_R": -0.039,
-    "total_R": -9.328,
+    "losses": 143,
+    "win_rate_pct": 40.9,
+    "expectancy_R": -0.044,
+    "total_R": -10.651,
     "max_drawdown_pct": 16.76
   },
   "open_trades": [],
@@ -4586,6 +4586,63 @@
       "r_multiple": 0.996,
       "pnl_usd": 32.91,
       "balance_after": 4683.43
+    },
+    {
+      "id": "2026-12-21-MSFT-3",
+      "ticker": "MSFT",
+      "setup": "orb_long",
+      "entry": 464.89,
+      "stop": 458.99,
+      "target": 476.69,
+      "shares": 5,
+      "risk_usd": 29.499999999999886,
+      "opened": "2026-12-21",
+      "entry_bar": 22,
+      "note": "30-min opening range 459.45\u2013464.66; long on the break of 464.66 with volume \u2265 1.0\u00d7 the opening average.",
+      "exit": 458.99,
+      "closed": "2026-12-21",
+      "reason": "stop",
+      "r_multiple": -1.05,
+      "pnl_usd": -30.97,
+      "balance_after": 4652.46
+    },
+    {
+      "id": "2026-12-21-AAPL-2",
+      "ticker": "AAPL",
+      "setup": "orb_long",
+      "entry": 342.2099914550781,
+      "stop": 335.77,
+      "target": 353.29,
+      "shares": 5,
+      "risk_usd": 29.20000000000016,
+      "opened": "2026-12-21",
+      "entry_bar": 76,
+      "note": "30-min opening range 336.11\u2013341.44; long on the break of 341.44 with volume \u2265 1.0\u00d7 the opening average.",
+      "exit": 341.91,
+      "closed": "2026-12-21",
+      "reason": "eod_flat",
+      "r_multiple": -0.097,
+      "pnl_usd": -2.96,
+      "balance_after": 4649.5
+    },
+    {
+      "id": "2026-12-21-AMZN-5",
+      "ticker": "AMZN",
+      "setup": "orb_long",
+      "entry": 269.8399963378906,
+      "stop": 267.1,
+      "target": 275.08,
+      "shares": 13,
+      "risk_usd": 34.579999999999586,
+      "opened": "2026-12-21",
+      "entry_bar": 77,
+      "note": "30-min opening range 267.37\u2013269.63; long on the break of 269.63 with volume \u2265 1.0\u00d7 the opening average.",
+      "exit": 269.495,
+      "closed": "2026-12-21",
+      "reason": "eod_flat",
+      "r_multiple": -0.176,
+      "pnl_usd": -6.21,
+      "balance_after": 4643.29
     }
   ],
   "sessions": [
@@ -5712,6 +5769,17 @@
       ],
       "realized_R": 2.161,
       "actions": "QQQ eod_flat +1.17R; TSLA eod_flat +1.00R",
+      "personality": "rabbit"
+    },
+    {
+      "date": "2026-12-21",
+      "trades": [
+        "2026-12-21-MSFT-3",
+        "2026-12-21-AAPL-2",
+        "2026-12-21-AMZN-5"
+      ],
+      "realized_R": -1.323,
+      "actions": "MSFT stop -1.05R; AAPL eod_flat -0.10R; AMZN eod_flat -0.18R",
       "personality": "rabbit"
     }
   ],
