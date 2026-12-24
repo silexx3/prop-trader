@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 1947.83,
+    "balance": 2090.5,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 393,
-    "wins": 148,
+    "trades_closed": 397,
+    "wins": 152,
     "losses": 245,
-    "win_rate_pct": 37.7,
-    "expectancy_R": -0.107,
-    "total_R": -41.972,
+    "win_rate_pct": 38.3,
+    "expectancy_R": -0.096,
+    "total_R": -38.301,
     "max_drawdown_pct": 76.68
   },
   "open_trades": [],
@@ -7512,6 +7512,82 @@
       "r_multiple": 0.095,
       "pnl_usd": 5.12,
       "balance_after": 1947.83
+    },
+    {
+      "id": "2026-12-23-NVDA-8",
+      "ticker": "NVDA",
+      "setup": "vwap_pullback",
+      "entry": 135.76,
+      "stop": 135.33,
+      "target": 136.62,
+      "shares": 90,
+      "risk_usd": 38.699999999998056,
+      "opened": "2026-12-23",
+      "entry_bar": 18,
+      "note": "Held above VWAP then first pullback into it (bar 17); long on reclaim of 135.75, stop under the dip 135.47.",
+      "exit": 136.62,
+      "closed": "2026-12-23",
+      "reason": "target",
+      "r_multiple": 1.95,
+      "pnl_usd": 75.47,
+      "balance_after": 2023.3
+    },
+    {
+      "id": "2026-12-23-QQQ-1",
+      "ticker": "QQQ",
+      "setup": "orb_long",
+      "entry": 674.6500244140625,
+      "stop": 665.73,
+      "target": 688.62,
+      "shares": 5,
+      "risk_usd": 38.14999999999998,
+      "opened": "2026-12-23",
+      "entry_bar": 49,
+      "note": "30-min opening range 666.40\u2013673.02; long on the break of 673.02 with volume \u2265 1.2\u00d7 the opening average.",
+      "exit": 677.23,
+      "closed": "2026-12-23",
+      "reason": "eod_flat",
+      "r_multiple": 0.239,
+      "pnl_usd": 10.99,
+      "balance_after": 2034.29
+    },
+    {
+      "id": "2026-12-23-SPY-0",
+      "ticker": "SPY",
+      "setup": "orb_long",
+      "entry": 732.8599853515625,
+      "stop": 726.21,
+      "target": 743.4,
+      "shares": 7,
+      "risk_usd": 40.11000000000013,
+      "opened": "2026-12-23",
+      "entry_bar": 51,
+      "note": "30-min opening range 726.94\u2013731.57; long on the break of 731.57 with volume \u2265 1.2\u00d7 the opening average.",
+      "exit": 734.46,
+      "closed": "2026-12-23",
+      "reason": "eod_flat",
+      "r_multiple": 0.191,
+      "pnl_usd": 9.19,
+      "balance_after": 2043.48
+    },
+    {
+      "id": "2026-12-23-AMD-7",
+      "ticker": "AMD",
+      "setup": "vwap_pullback",
+      "entry": 479.23,
+      "stop": 473.16,
+      "target": 491.37,
+      "shares": 6,
+      "risk_usd": 36.41999999999996,
+      "opened": "2026-12-23",
+      "entry_bar": 62,
+      "note": "Held above VWAP then first pullback into it (bar 9); long on reclaim of 479.22, stop under the dip 473.63.",
+      "exit": 487.37,
+      "closed": "2026-12-23",
+      "reason": "eod_flat",
+      "r_multiple": 1.291,
+      "pnl_usd": 47.02,
+      "balance_after": 2090.5
     }
   ],
   "sessions": [
@@ -8816,6 +8892,18 @@
       ],
       "realized_R": 0.995,
       "actions": "AMD stop -1.05R; TSLA target +1.95R; AMZN eod_flat +0.10R",
+      "personality": "shark"
+    },
+    {
+      "date": "2026-12-23",
+      "trades": [
+        "2026-12-23-NVDA-8",
+        "2026-12-23-QQQ-1",
+        "2026-12-23-SPY-0",
+        "2026-12-23-AMD-7"
+      ],
+      "realized_R": 3.671,
+      "actions": "NVDA target +1.95R; QQQ eod_flat +0.24R; SPY eod_flat +0.19R; AMD eod_flat +1.29R",
       "personality": "shark"
     }
   ],

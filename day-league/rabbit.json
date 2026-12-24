@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 4608.32,
+    "balance": 4624.99,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 243,
-    "wins": 99,
+    "trades_closed": 245,
+    "wins": 101,
     "losses": 144,
-    "win_rate_pct": 40.7,
-    "expectancy_R": -0.048,
-    "total_R": -11.701,
+    "win_rate_pct": 41.2,
+    "expectancy_R": -0.046,
+    "total_R": -11.271,
     "max_drawdown_pct": 16.76
   },
   "open_trades": [],
@@ -4662,6 +4662,44 @@
       "r_multiple": -1.05,
       "pnl_usd": -34.97,
       "balance_after": 4608.32
+    },
+    {
+      "id": "2026-12-23-QQQ-1",
+      "ticker": "QQQ",
+      "setup": "orb_long",
+      "entry": 674.6500244140625,
+      "stop": 665.73,
+      "target": 688.62,
+      "shares": 4,
+      "risk_usd": 30.519999999999982,
+      "opened": "2026-12-23",
+      "entry_bar": 49,
+      "note": "30-min opening range 666.40\u2013673.02; long on the break of 673.02 with volume \u2265 1.0\u00d7 the opening average.",
+      "exit": 677.23,
+      "closed": "2026-12-23",
+      "reason": "eod_flat",
+      "r_multiple": 0.239,
+      "pnl_usd": 8.79,
+      "balance_after": 4617.11
+    },
+    {
+      "id": "2026-12-23-SPY-0",
+      "ticker": "SPY",
+      "setup": "orb_long",
+      "entry": 732.8599853515625,
+      "stop": 726.21,
+      "target": 743.4,
+      "shares": 6,
+      "risk_usd": 34.38000000000011,
+      "opened": "2026-12-23",
+      "entry_bar": 51,
+      "note": "30-min opening range 726.94\u2013731.57; long on the break of 731.57 with volume \u2265 1.0\u00d7 the opening average.",
+      "exit": 734.46,
+      "closed": "2026-12-23",
+      "reason": "eod_flat",
+      "r_multiple": 0.191,
+      "pnl_usd": 7.88,
+      "balance_after": 4624.99
     }
   ],
   "sessions": [
@@ -5808,6 +5846,16 @@
       ],
       "realized_R": -1.05,
       "actions": "AMD stop -1.05R",
+      "personality": "rabbit"
+    },
+    {
+      "date": "2026-12-23",
+      "trades": [
+        "2026-12-23-QQQ-1",
+        "2026-12-23-SPY-0"
+      ],
+      "realized_R": 0.43,
+      "actions": "QQQ eod_flat +0.24R; SPY eod_flat +0.19R",
       "personality": "rabbit"
     }
   ],

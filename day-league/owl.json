@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 4371.64,
+    "balance": 4461.26,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 169,
-    "wins": 70,
+    "trades_closed": 171,
+    "wins": 72,
     "losses": 99,
-    "win_rate_pct": 41.4,
-    "expectancy_R": -0.076,
-    "total_R": -12.864,
+    "win_rate_pct": 42.1,
+    "expectancy_R": -0.065,
+    "total_R": -11.042,
     "max_drawdown_pct": 25.36
   },
   "open_trades": [],
@@ -3256,6 +3256,44 @@
       "r_multiple": 1.898,
       "pnl_usd": 82.61,
       "balance_after": 4371.64
+    },
+    {
+      "id": "2026-12-23-NVDA-8",
+      "ticker": "NVDA",
+      "setup": "vwap_pullback",
+      "entry": 135.82000732421875,
+      "stop": 135.33,
+      "target": 136.62,
+      "shares": 101,
+      "risk_usd": 43.42999999999782,
+      "opened": "2026-12-23",
+      "entry_bar": 24,
+      "note": "Held above VWAP then first pullback into it (bar 17); long on reclaim of 135.75, stop under the dip 135.47.",
+      "exit": 136.62,
+      "closed": "2026-12-23",
+      "reason": "target",
+      "r_multiple": 1.583,
+      "pnl_usd": 78.63,
+      "balance_after": 4450.27
+    },
+    {
+      "id": "2026-12-23-QQQ-1",
+      "ticker": "QQQ",
+      "setup": "orb_long",
+      "entry": 674.6500244140625,
+      "stop": 665.73,
+      "target": 688.62,
+      "shares": 5,
+      "risk_usd": 38.14999999999998,
+      "opened": "2026-12-23",
+      "entry_bar": 49,
+      "note": "30-min opening range 666.40\u2013673.02; long on the break of 673.02 with volume \u2265 1.2\u00d7 the opening average.",
+      "exit": 677.23,
+      "closed": "2026-12-23",
+      "reason": "eod_flat",
+      "r_multiple": 0.239,
+      "pnl_usd": 10.99,
+      "balance_after": 4461.26
     }
   ],
   "sessions": [
@@ -4317,6 +4355,16 @@
       ],
       "realized_R": 0.848,
       "actions": "AMD stop -1.05R; TSLA target +1.90R",
+      "personality": "owl"
+    },
+    {
+      "date": "2026-12-23",
+      "trades": [
+        "2026-12-23-NVDA-8",
+        "2026-12-23-QQQ-1"
+      ],
+      "realized_R": 1.822,
+      "actions": "NVDA target +1.58R; QQQ eod_flat +0.24R",
       "personality": "owl"
     }
   ],
