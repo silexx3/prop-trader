@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 4461.26,
+    "balance": 4451.09,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 171,
-    "wins": 72,
-    "losses": 99,
-    "win_rate_pct": 42.1,
+    "trades_closed": 173,
+    "wins": 73,
+    "losses": 100,
+    "win_rate_pct": 42.2,
     "expectancy_R": -0.065,
-    "total_R": -11.042,
+    "total_R": -11.281,
     "max_drawdown_pct": 25.36
   },
   "open_trades": [],
@@ -3294,6 +3294,44 @@
       "r_multiple": 0.239,
       "pnl_usd": 10.99,
       "balance_after": 4461.26
+    },
+    {
+      "id": "2026-12-24-META-8",
+      "ticker": "META",
+      "setup": "vwap_pullback",
+      "entry": 739.76,
+      "stop": 737.81,
+      "target": 743.66,
+      "shares": 22,
+      "risk_usd": 42.900000000001,
+      "opened": "2026-12-24",
+      "entry_bar": 14,
+      "note": "Held above VWAP then first pullback into it (bar 10); long on reclaim of 739.75, stop under the dip 738.55.",
+      "exit": 737.81,
+      "closed": "2026-12-24",
+      "reason": "stop",
+      "r_multiple": -1.05,
+      "pnl_usd": -45.05,
+      "balance_after": 4416.21
+    },
+    {
+      "id": "2026-12-24-AAPL-2",
+      "ticker": "AAPL",
+      "setup": "orb_long",
+      "entry": 344.13,
+      "stop": 342.26,
+      "target": 347.87,
+      "shares": 23,
+      "risk_usd": 43.010000000000105,
+      "opened": "2026-12-24",
+      "entry_bar": 6,
+      "note": "30-min opening range 342.60\u2013343.96; long on the break of 343.96 with volume \u2265 1.2\u00d7 the opening average.",
+      "exit": 345.74,
+      "closed": "2026-12-24",
+      "reason": "eod_flat",
+      "r_multiple": 0.811,
+      "pnl_usd": 34.88,
+      "balance_after": 4451.09
     }
   ],
   "sessions": [
@@ -4365,6 +4403,16 @@
       ],
       "realized_R": 1.822,
       "actions": "NVDA target +1.58R; QQQ eod_flat +0.24R",
+      "personality": "owl"
+    },
+    {
+      "date": "2026-12-24",
+      "trades": [
+        "2026-12-24-META-8",
+        "2026-12-24-AAPL-2"
+      ],
+      "realized_R": -0.239,
+      "actions": "META stop -1.05R; AAPL eod_flat +0.81R",
       "personality": "owl"
     }
   ],

@@ -4,7 +4,7 @@
   "account": {
     "currency": "USD",
     "starting_balance": 5000.0,
-    "balance": 4624.99,
+    "balance": 4636.86,
     "open_risk_R": 0
   },
   "rules": {
@@ -35,12 +35,12 @@
     "GOOGL"
   ],
   "stats": {
-    "trades_closed": 245,
-    "wins": 101,
-    "losses": 144,
-    "win_rate_pct": 41.2,
-    "expectancy_R": -0.046,
-    "total_R": -11.271,
+    "trades_closed": 247,
+    "wins": 102,
+    "losses": 145,
+    "win_rate_pct": 41.3,
+    "expectancy_R": -0.044,
+    "total_R": -10.953,
     "max_drawdown_pct": 16.76
   },
   "open_trades": [],
@@ -4700,6 +4700,44 @@
       "r_multiple": 0.191,
       "pnl_usd": 7.88,
       "balance_after": 4624.99
+    },
+    {
+      "id": "2026-12-24-AAPL-3",
+      "ticker": "AAPL",
+      "setup": "orb_long",
+      "entry": 344.13,
+      "stop": 342.26,
+      "target": 347.87,
+      "shares": 18,
+      "risk_usd": 33.66000000000008,
+      "opened": "2026-12-24",
+      "entry_bar": 6,
+      "note": "30-min opening range 342.60\u2013343.96; long on the break of 343.96 with volume \u2265 1.0\u00d7 the opening average.",
+      "exit": 345.74,
+      "closed": "2026-12-24",
+      "reason": "eod_flat",
+      "r_multiple": 0.811,
+      "pnl_usd": 27.3,
+      "balance_after": 4652.29
+    },
+    {
+      "id": "2026-12-24-QQQ-1",
+      "ticker": "QQQ",
+      "setup": "orb_long",
+      "entry": 683.08,
+      "stop": 677.86,
+      "target": 693.52,
+      "shares": 6,
+      "risk_usd": 31.320000000000164,
+      "opened": "2026-12-24",
+      "entry_bar": 20,
+      "note": "30-min opening range 678.54\u2013682.74; long on the break of 682.74 with volume \u2265 1.0\u00d7 the opening average.",
+      "exit": 680.77,
+      "closed": "2026-12-24",
+      "reason": "eod_flat",
+      "r_multiple": -0.493,
+      "pnl_usd": -15.43,
+      "balance_after": 4636.86
     }
   ],
   "sessions": [
@@ -5856,6 +5894,16 @@
       ],
       "realized_R": 0.43,
       "actions": "QQQ eod_flat +0.24R; SPY eod_flat +0.19R",
+      "personality": "rabbit"
+    },
+    {
+      "date": "2026-12-24",
+      "trades": [
+        "2026-12-24-AAPL-3",
+        "2026-12-24-QQQ-1"
+      ],
+      "realized_R": 0.318,
+      "actions": "AAPL eod_flat +0.81R; QQQ eod_flat -0.49R",
       "personality": "rabbit"
     }
   ],
