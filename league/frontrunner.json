@@ -40,17 +40,17 @@
   ],
   "pending_orders": [
     {
-      "id": "beb91832",
+      "id": "86602203",
       "ticker": "INDA",
       "setup": "base_breakout",
       "entry": 53.52,
-      "stop": 51.68,
-      "target": 57.2,
-      "shares": 28,
-      "risk_usd": 51.52,
-      "placed": "2026-12-24",
-      "note": "4-week base 51.78\u201353.47 (3.3% range) near highs; entry on break of 53.47; fill requires volume \u2265 8,965,440 (1.5\u00d7 avg) \u2014 a quiet break is not the setup.",
-      "min_volume": 8965440.0
+      "stop": 51.43,
+      "target": 57.7,
+      "shares": 24,
+      "risk_usd": 50.16,
+      "placed": "2026-12-28",
+      "note": "4-week base 51.53\u201353.47 (3.8% range) near highs; entry on break of 53.47; fill requires volume \u2265 8,745,450 (1.5\u00d7 avg) \u2014 a quiet break is not the setup.",
+      "min_volume": 8745450.0
     }
   ],
   "closed_trades": [
@@ -1590,6 +1590,20 @@
       "lessons": [
         "Orders placed, none filled yet \u2014 patience between signal and fill is part of the edge.",
         "Skipped 2 candidate(s) and logged them: skips are data too."
+      ],
+      "variant": "pullback-deep-swing"
+    },
+    {
+      "date": "2026-12-28",
+      "regime": "SPY 738.58, choppy uptrend (above 50, testing 20); QQQ 678.67, choppy uptrend (above 50, testing 20)",
+      "actions": "INDA base_breakout order placed: entry 53.52, stop 51.43, target 57.7, 24 shares; SPY base_breakout candidate skipped.",
+      "trades": [],
+      "realized_R": 0,
+      "brutality": 0,
+      "brutality_note": "Tape moved 0.5% on average; we were flat. Sitting out is a position.",
+      "lessons": [
+        "Orders placed, none filled yet \u2014 patience between signal and fill is part of the edge.",
+        "Skipped 1 candidate(s) and logged them: skips are data too."
       ],
       "variant": "pullback-deep-swing"
     }
@@ -4122,6 +4136,14 @@
       "entry": 91.63,
       "stop": 84.3,
       "reason": "correlation guard \u2014 EWJ moves with SPY (0.91 over 90d): one bet, two tickets"
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "SPY",
+      "setup": "base_breakout",
+      "entry": 741.21,
+      "stop": 684.15,
+      "reason": "blocked by rules: Stop is too wide: risking $51.71 at $57.06/share buys 0 shares."
     }
   ]
 }
