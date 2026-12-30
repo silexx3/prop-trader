@@ -9101,6 +9101,13 @@
       "realized_R": 1.421,
       "actions": "AMD stop -1.05R; TSLA target +1.95R; QQQ eod_flat +0.32R; AMZN eod_flat +0.04R; SPY eod_flat +0.16R",
       "personality": "shark"
+    },
+    {
+      "date": "2026-12-29",
+      "trades": [],
+      "realized_R": 0,
+      "actions": "No trades \u2014 this personality found nothing worth doing.",
+      "personality": "shark"
     }
   ],
   "skipped_candidates": [

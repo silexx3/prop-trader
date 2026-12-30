@@ -5953,6 +5953,13 @@
       "realized_R": 0.36,
       "actions": "QQQ eod_flat +0.32R; AMZN eod_flat +0.04R",
       "personality": "rabbit"
+    },
+    {
+      "date": "2026-12-29",
+      "trades": [],
+      "realized_R": 0,
+      "actions": "No trades \u2014 this personality found nothing worth doing.",
+      "personality": "rabbit"
     }
   ],
   "skipped_candidates": [
