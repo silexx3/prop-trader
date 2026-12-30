@@ -9469,6 +9469,85 @@
           "max_drawdown_pct": 4.17
         }
       ]
+    },
+    {
+      "run": 126,
+      "at": "2026-12-30T13:04:09+00:00",
+      "window": [
+        "2017-05-26",
+        "2019-10-08"
+      ],
+      "tickers": [
+        "AAPL",
+        "AMD",
+        "EWA",
+        "EWJ",
+        "EWT",
+        "EWY",
+        "FXI",
+        "INDA",
+        "MSFT",
+        "NVDA",
+        "QQQ"
+      ],
+      "results": [
+        {
+          "variant": "charter-baseline",
+          "trades": 22,
+          "expectancy_R": 0.321,
+          "win_rate_pct": 45.5,
+          "total_R": 7.072,
+          "max_drawdown_pct": 3.47
+        },
+        {
+          "variant": "base-6-weeks",
+          "trades": 24,
+          "expectancy_R": 0.453,
+          "win_rate_pct": 50.0,
+          "total_R": 10.88,
+          "max_drawdown_pct": 3.37
+        },
+        {
+          "variant": "base-8-weeks-tight",
+          "trades": 30,
+          "expectancy_R": 0.559,
+          "win_rate_pct": 53.3,
+          "total_R": 16.785,
+          "max_drawdown_pct": 4.12
+        },
+        {
+          "variant": "base-loose-range",
+          "trades": 21,
+          "expectancy_R": 0.244,
+          "win_rate_pct": 42.9,
+          "total_R": 5.122,
+          "max_drawdown_pct": 3.47
+        },
+        {
+          "variant": "pullback-deep-swing",
+          "trades": 16,
+          "expectancy_R": 0.217,
+          "win_rate_pct": 43.8,
+          "total_R": 3.477,
+          "max_drawdown_pct": 3.14
+        },
+        {
+          "variant": "pullback-wide-zone",
+          "trades": 17,
+          "expectancy_R": 0.515,
+          "win_rate_pct": 52.9,
+          "total_R": 8.758,
+          "max_drawdown_pct": 3.01
+        },
+        {
+          "variant": "wider-stop-buffer",
+          "trades": 18,
+          "expectancy_R": 0.285,
+          "win_rate_pct": 44.4,
+          "total_R": 5.129,
+          "max_drawdown_pct": 3.02
+        }
+      ]
     }
   ]
 }
