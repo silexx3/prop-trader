@@ -9548,6 +9548,76 @@
           "max_drawdown_pct": 3.02
         }
       ]
+    },
+    {
+      "run": 127,
+      "at": "2026-12-31T13:23:58+00:00",
+      "window": [
+        "1983-02-03",
+        "1985-06-12"
+      ],
+      "tickers": [
+        "AAPL",
+        "AMD"
+      ],
+      "results": [
+        {
+          "variant": "charter-baseline",
+          "trades": 12,
+          "expectancy_R": -0.55,
+          "win_rate_pct": 16.7,
+          "total_R": -6.6,
+          "max_drawdown_pct": 9.98
+        },
+        {
+          "variant": "base-6-weeks",
+          "trades": 12,
+          "expectancy_R": -0.55,
+          "win_rate_pct": 16.7,
+          "total_R": -6.6,
+          "max_drawdown_pct": 9.98
+        },
+        {
+          "variant": "base-8-weeks-tight",
+          "trades": 12,
+          "expectancy_R": -0.55,
+          "win_rate_pct": 16.7,
+          "total_R": -6.6,
+          "max_drawdown_pct": 9.98
+        },
+        {
+          "variant": "base-loose-range",
+          "trades": 12,
+          "expectancy_R": -0.55,
+          "win_rate_pct": 16.7,
+          "total_R": -6.6,
+          "max_drawdown_pct": 9.98
+        },
+        {
+          "variant": "pullback-deep-swing",
+          "trades": 11,
+          "expectancy_R": -0.505,
+          "win_rate_pct": 18.2,
+          "total_R": -5.55,
+          "max_drawdown_pct": 9.03
+        },
+        {
+          "variant": "pullback-wide-zone",
+          "trades": 12,
+          "expectancy_R": -0.55,
+          "win_rate_pct": 16.7,
+          "total_R": -6.6,
+          "max_drawdown_pct": 9.98
+        },
+        {
+          "variant": "wider-stop-buffer",
+          "trades": 13,
+          "expectancy_R": -0.358,
+          "win_rate_pct": 23.1,
+          "total_R": -4.65,
+          "max_drawdown_pct": 8.25
+        }
+      ]
     }
   ]
 }
