@@ -3246,6 +3246,13 @@
       "realized_R": 0,
       "actions": "No trades \u2014 this personality found nothing worth doing.",
       "personality": "turtle"
+    },
+    {
+      "date": "2026-12-30",
+      "trades": [],
+      "realized_R": 0,
+      "actions": "No trades \u2014 this personality found nothing worth doing.",
+      "personality": "turtle"
     }
   ],
   "skipped_candidates": [

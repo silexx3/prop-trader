@@ -9108,6 +9108,13 @@
       "realized_R": 0,
       "actions": "No trades \u2014 this personality found nothing worth doing.",
       "personality": "shark"
+    },
+    {
+      "date": "2026-12-30",
+      "trades": [],
+      "realized_R": 0,
+      "actions": "No trades \u2014 this personality found nothing worth doing.",
+      "personality": "shark"
     }
   ],
   "skipped_candidates": [

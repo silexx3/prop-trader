@@ -26,17 +26,17 @@
   "open_trades": [],
   "pending_orders": [
     {
-      "id": "edad18e1",
+      "id": "dc9be58a",
       "ticker": "INDA",
       "setup": "base_breakout",
-      "entry": 53.52,
-      "stop": 51.43,
-      "target": 57.7,
-      "shares": 12,
-      "risk_usd": 25.08,
-      "placed": "2026-12-28",
-      "note": "4-week base 51.53\u201353.47 (3.8% range) near highs; entry on break of 53.47; fill requires volume \u2265 8,745,450 (1.5\u00d7 avg) \u2014 a quiet break is not the setup.",
-      "min_volume": 8745450.0
+      "entry": 53.49,
+      "stop": 51.31,
+      "target": 57.85,
+      "shares": 11,
+      "risk_usd": 23.98,
+      "placed": "2026-12-29",
+      "note": "4-week base 51.41\u201353.44 (3.9% range) near highs; entry on break of 53.44; fill requires volume \u2265 8,618,895 (1.5\u00d7 avg) \u2014 a quiet break is not the setup.",
+      "min_volume": 8618895.0
     }
   ],
   "closed_trades": [
@@ -1566,6 +1566,20 @@
       "lessons": [
         "Orders placed, none filled yet \u2014 patience between signal and fill is part of the edge.",
         "Skipped 1 candidate(s) and logged them: skips are data too."
+      ],
+      "variant": "charter-baseline"
+    },
+    {
+      "date": "2026-12-29",
+      "regime": "SPY 736.27, choppy uptrend (above 50, testing 20); QQQ 674.72, choppy uptrend (above 50, testing 20)",
+      "actions": "INDA base_breakout order placed: entry 53.49, stop 51.31, target 57.85, 11 shares; SPY base_breakout candidate skipped; AAPL base_breakout candidate skipped; EWJ base_breakout candidate skipped.",
+      "trades": [],
+      "realized_R": 0,
+      "brutality": 0,
+      "brutality_note": "Tape moved 0.5% on average; we were flat. Sitting out is a position.",
+      "lessons": [
+        "Orders placed, none filled yet \u2014 patience between signal and fill is part of the edge.",
+        "Skipped 3 candidate(s) and logged them: skips are data too."
       ],
       "variant": "charter-baseline"
     }
@@ -4962,6 +4976,30 @@
       "entry": 741.21,
       "stop": 684.15,
       "reason": "blocked by rules: Stop is too wide: risking $25.15 at $57.06/share buys 0 shares."
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "SPY",
+      "setup": "base_breakout",
+      "entry": 741.21,
+      "stop": 684.15,
+      "reason": "blocked by rules: Stop is too wide: risking $25.15 at $57.06/share buys 0 shares."
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "AAPL",
+      "setup": "base_breakout",
+      "entry": 355.05,
+      "stop": 322.55,
+      "reason": "blocked by rules: Stop is too wide: risking $25.15 at $32.50/share buys 0 shares."
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "EWJ",
+      "setup": "base_breakout",
+      "entry": 91.63,
+      "stop": 84.3,
+      "reason": "correlation guard \u2014 EWJ moves with SPY (0.91 over 90d): one bet, two tickets"
     }
   ]
 }
