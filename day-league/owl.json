@@ -4476,6 +4476,13 @@
       "realized_R": 0,
       "actions": "No trades \u2014 this personality found nothing worth doing.",
       "personality": "owl"
+    },
+    {
+      "date": "2026-12-31",
+      "trades": [],
+      "realized_R": 0,
+      "actions": "No trades \u2014 this personality found nothing worth doing.",
+      "personality": "owl"
     }
   ],
   "skipped_candidates": [
@@ -4806,6 +4813,14 @@
       "entry": 731.06,
       "stop": 724.35,
       "reason": "gapped past trigger (734.10 vs 731.06, >0.25R) \u2014 chasing is not the setup"
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "TSLA",
+      "setup": "vwap_pullback",
+      "entry": 387.32,
+      "stop": 386.01,
+      "reason": "gapped past trigger (388.35 vs 387.32, >0.25R) \u2014 chasing is not the setup"
     }
   ]
 }

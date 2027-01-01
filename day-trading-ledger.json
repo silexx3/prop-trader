@@ -7802,6 +7802,15 @@
       "lessons": [
         "Replayed 10 tickers on 5-minute bars; 0 trade(s), +0.00R after costs."
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "trades": [],
+      "realized_R": 0,
+      "actions": "No day trades \u2014 no setup triggered. Sitting out is a position.",
+      "lessons": [
+        "Replayed 10 tickers on 5-minute bars; 0 trade(s), +0.00R after costs."
+      ]
     }
   ],
   "skipped_candidates": [
@@ -8324,6 +8333,14 @@
       "entry": 271.79,
       "stop": 269.61,
       "reason": "gapped past trigger (272.44 vs 271.79, >0.25R) \u2014 chasing is not the setup"
+    },
+    {
+      "date": "2026-12-31",
+      "ticker": "TSLA",
+      "setup": "vwap_pullback",
+      "entry": 387.32,
+      "stop": 386.01,
+      "reason": "gapped past trigger (387.77 vs 387.32, >0.25R) \u2014 chasing is not the setup"
     }
   ]
 }

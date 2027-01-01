@@ -24,21 +24,7 @@
     "max_drawdown_pct": 0.4
   },
   "open_trades": [],
-  "pending_orders": [
-    {
-      "id": "dc9be58a",
-      "ticker": "INDA",
-      "setup": "base_breakout",
-      "entry": 53.49,
-      "stop": 51.31,
-      "target": 57.85,
-      "shares": 11,
-      "risk_usd": 23.98,
-      "placed": "2026-12-29",
-      "note": "4-week base 51.41\u201353.44 (3.9% range) near highs; entry on break of 53.44; fill requires volume \u2265 8,618,895 (1.5\u00d7 avg) \u2014 a quiet break is not the setup.",
-      "min_volume": 8618895.0
-    }
-  ],
+  "pending_orders": [],
   "closed_trades": [
     {
       "id": "ad14cd91",
@@ -1580,6 +1566,19 @@
       "lessons": [
         "Orders placed, none filled yet \u2014 patience between signal and fill is part of the edge.",
         "Skipped 3 candidate(s) and logged them: skips are data too."
+      ],
+      "variant": "charter-baseline"
+    },
+    {
+      "date": "2026-12-30",
+      "regime": "SPY 729.61, bounce attempt (above 20, below 50); QQQ 669.63, choppy uptrend (above 50, testing 20)",
+      "actions": "SPY base_breakout candidate skipped; AAPL base_breakout candidate skipped; EWJ base_breakout candidate skipped; INDA base_breakout candidate skipped.",
+      "trades": [],
+      "realized_R": 0,
+      "brutality": 1,
+      "brutality_note": "Tape moved 0.9% on average; we were flat. Sitting out is a position.",
+      "lessons": [
+        "Skipped 4 candidate(s) and logged them: skips are data too."
       ],
       "variant": "charter-baseline"
     }
@@ -5000,6 +4999,38 @@
       "entry": 91.63,
       "stop": 84.3,
       "reason": "correlation guard \u2014 EWJ moves with SPY (0.91 over 90d): one bet, two tickets"
+    },
+    {
+      "date": "2026-12-30",
+      "ticker": "SPY",
+      "setup": "base_breakout",
+      "entry": 741.21,
+      "stop": 684.15,
+      "reason": "regime off \u2014 SPY 729.61 below its 50-day SMA 734.66; longs stand down"
+    },
+    {
+      "date": "2026-12-30",
+      "ticker": "AAPL",
+      "setup": "base_breakout",
+      "entry": 355.05,
+      "stop": 322.55,
+      "reason": "regime off \u2014 SPY 729.61 below its 50-day SMA 734.66; longs stand down"
+    },
+    {
+      "date": "2026-12-30",
+      "ticker": "EWJ",
+      "setup": "base_breakout",
+      "entry": 91.63,
+      "stop": 84.3,
+      "reason": "regime off \u2014 SPY 729.61 below its 50-day SMA 734.66; longs stand down"
+    },
+    {
+      "date": "2026-12-30",
+      "ticker": "INDA",
+      "setup": "base_breakout",
+      "entry": 53.49,
+      "stop": 50.88,
+      "reason": "regime off \u2014 SPY 729.61 below its 50-day SMA 734.66; longs stand down"
     }
   ]
 }
