@@ -40,17 +40,17 @@
   ],
   "pending_orders": [
     {
-      "id": "cd9e26d1",
-      "ticker": "EWJ",
+      "id": "20dcf8cf",
+      "ticker": "SPY",
       "setup": "base_breakout",
-      "entry": 91.63,
-      "stop": 84.3,
-      "target": 106.29,
-      "shares": 6,
-      "risk_usd": 43.98,
-      "placed": "2026-12-30",
-      "note": "4-week base 84.47\u201391.54 (8.4% range) near highs; entry on break of 91.54; fill requires volume \u2265 5,380,042 (1.5\u00d7 avg) \u2014 a quiet break is not the setup.",
-      "min_volume": 5380042.0
+      "entry": 741.21,
+      "stop": 701.16,
+      "target": 821.31,
+      "shares": 1,
+      "risk_usd": 40.05,
+      "placed": "2026-12-31",
+      "note": "4-week base 685.53\u2013740.47 (8.0% range) near highs; entry on break of 740.47; fill requires volume \u2265 79,088,468 (1.5\u00d7 avg) \u2014 a quiet break is not the setup.",
+      "min_volume": 79088468.0
     }
   ],
   "closed_trades": [
@@ -1712,6 +1712,20 @@
       "lessons": [
         "Orders placed, none filled yet \u2014 patience between signal and fill is part of the edge.",
         "Skipped 2 candidate(s) and logged them: skips are data too."
+      ],
+      "variant": "charter-baseline"
+    },
+    {
+      "date": "2026-12-31",
+      "regime": "SPY 723.41, bounce attempt (above 20, below 50); QQQ 662.52, bounce attempt (above 20, below 50)",
+      "actions": "SPY base_breakout order placed: entry 741.21, stop 701.16, target 821.31, 1 shares; INDA base_breakout candidate skipped.",
+      "trades": [],
+      "realized_R": 0,
+      "brutality": 1,
+      "brutality_note": "Tape moved 0.8% on average; we were flat. Sitting out is a position.",
+      "lessons": [
+        "Orders placed, none filled yet \u2014 patience between signal and fill is part of the edge.",
+        "Skipped 1 candidate(s) and logged them: skips are data too."
       ],
       "variant": "charter-baseline"
     }
@@ -4191,6 +4205,14 @@
     },
     {
       "date": "2026-12-30",
+      "ticker": "INDA",
+      "setup": "base_breakout",
+      "entry": 53.49,
+      "stop": 50.88,
+      "reason": "blocked by rules: Max 2 positions: 1 open + 1 pending already."
+    },
+    {
+      "date": "2026-12-31",
       "ticker": "INDA",
       "setup": "base_breakout",
       "entry": 53.49,
